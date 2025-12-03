@@ -1,0 +1,579 @@
+/* .project-card {
+  background: var(--secondary-bg);
+  border-radius: 10px;
+  padding: 2rem;
+  border: 1px solid rgba(0, 217, 255, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--accent-cyan);
+  box-shadow: 0 15px 40px rgba(0, 217, 255, 0.2);
+}
+
+.project-card.featured {
+  border-color: var(--accent-teal);
+  background: linear-gradient(135deg, var(--secondary-bg) 0%, rgba(0, 191, 165, 0.05) 100%);
+}
+
+.featured-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: var(--accent-teal);
+  color: var(--primary-bg);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.project-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.project-title {
+  color: var(--text-primary);
+  font-size: 1.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.project-client {
+  color: var(--accent-cyan);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.project-type {
+  color: var(--accent-teal);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.project-description {
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.project-features h4 {
+  color: var(--accent-cyan);
+  font-size: 1rem;
+  margin-bottom: 0.8rem;
+}
+
+.project-features ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.project-features li {
+  color: var(--text-secondary);
+  padding-left: 1.5rem;
+  margin-bottom: 0.5rem;
+  position: relative;
+  font-size: 0.95rem;
+}
+
+.project-features li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: var(--accent-cyan);
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.tech-tag {
+  background: rgba(0, 217, 255, 0.1);
+  color: var(--accent-cyan);
+  padding: 0.4rem 0.8rem;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  border: 1px solid rgba(0, 217, 255, 0.2);
+}
+
+.project-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.project-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--accent-cyan);
+  padding: 0.6rem 1.2rem;
+  border: 1px solid var(--accent-cyan);
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.project-link:hover {
+  background: rgba(0, 217, 255, 0.1);
+  transform: translateX(5px);
+} */
+
+
+
+
+/* .project-card {
+  background: var(--secondary-bg);
+  border-radius: 10px;
+  border: 1px solid rgba(0, 217, 255, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--accent-cyan);
+  box-shadow: 0 15px 40px rgba(0, 217, 255, 0.2);
+}
+
+
+.project-image {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  position: relative;
+  background: linear-gradient(135deg, rgba(0, 217, 255, 0.1) 0%, rgba(0, 191, 165, 0.1) 100%);
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.05);
+}
+
+
+.project-content {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  flex: 1;
+}
+
+.project-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.project-title {
+  color: var(--text-primary);
+  font-size: 1.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.project-client {
+  color: var(--accent-cyan);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.project-type {
+  color: var(--accent-teal);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.project-description {
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.project-features h4 {
+  color: var(--accent-cyan);
+  font-size: 1rem;
+  margin-bottom: 0.8rem;
+}
+
+.project-features ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.project-features li {
+  color: var(--text-secondary);
+  padding-left: 1.5rem;
+  margin-bottom: 0.5rem;
+  position: relative;
+  font-size: 0.95rem;
+}
+
+.project-features li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: var(--accent-cyan);
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.tech-tag {
+  background: rgba(0, 217, 255, 0.1);
+  color: var(--accent-cyan);
+  padding: 0.4rem 0.8rem;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  border: 1px solid rgba(0, 217, 255, 0.2);
+}
+
+.project-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.project-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--accent-cyan);
+  padding: 0.6rem 1.2rem;
+  border: 1px solid var(--accent-cyan);
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.project-link:hover {
+  background: rgba(0, 217, 255, 0.1);
+  transform: translateX(5px);
+} */
+
+
+
+
+
+.project-card {
+  background: var(--secondary-bg);
+  border-radius: 10px;
+  border: 1px solid rgba(0, 217, 255, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--accent-cyan);
+  box-shadow: 0 15px 40px rgba(0, 217, 255, 0.2);
+}
+
+/* Project Image Styling */
+.project-image {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  position: relative;
+  background: linear-gradient(135deg, rgba(0, 217, 255, 0.1) 0%, rgba(0, 191, 165, 0.1) 100%);
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.05);
+}
+
+/* Project Content Area */
+.project-content {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  flex: 1;
+}
+
+.project-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.project-title {
+  color: var(--text-primary);
+  font-size: 1.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.project-client {
+  color: var(--accent-cyan);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.project-type {
+  color: var(--accent-teal);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.project-description {
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.tech-tag {
+  background: rgba(0, 217, 255, 0.1);
+  color: var(--accent-cyan);
+  padding: 0.4rem 0.8rem;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  border: 1px solid rgba(0, 217, 255, 0.2);
+}
+
+/* Project Actions - Key Changes */
+.project-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+
+.view-features-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-primary);
+  background: var(--accent-cyan);
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+  cursor: pointer;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.view-features-btn:hover {
+  background: rgba(0, 217, 255, 0.8);
+  transform: translateY(-2px);
+}
+
+.project-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--accent-cyan);
+  padding: 0.6rem 1.2rem;
+  border: 1px solid var(--accent-cyan);
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.project-link:hover {
+  background: rgba(0, 217, 255, 0.1);
+  transform: translateX(5px);
+}
+
+/* Features Modal Styles */
+.features-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 2rem;
+}
+
+.features-modal-content {
+  background: var(--secondary-bg);
+  border: 1px solid var(--accent-cyan);
+  border-radius: 15px;
+  padding: 2.5rem;
+  max-width: 600px;
+  width: 100%;
+  max-height: 80vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 20px 60px rgba(0, 217, 255, 0.3);
+}
+
+.close-modal {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: transparent;
+  border: none;
+  color: var(--accent-cyan);
+  font-size: 2rem;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.close-modal:hover {
+  background: rgba(0, 217, 255, 0.1);
+  transform: rotate(90deg);
+}
+
+.features-modal-content h3 {
+  color: var(--text-primary);
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.modal-client {
+  color: var(--accent-cyan);
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+
+.modal-features {
+  margin-bottom: 2rem;
+}
+
+.modal-features h4 {
+  color: var(--accent-cyan);
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.modal-features ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.modal-features li {
+  color: var(--text-secondary);
+  padding-left: 1.5rem;
+  margin-bottom: 0.8rem;
+  position: relative;
+  line-height: 1.6;
+}
+
+.modal-features li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: var(--accent-cyan);
+  font-size: 1.2rem;
+}
+
+.modal-tech {
+  margin-bottom: 2rem;
+}
+
+.modal-tech h4 {
+  color: var(--accent-cyan);
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: center;
+}
+
+.modal-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-primary);
+  background: var(--accent-cyan);
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.modal-link:hover {
+  background: rgba(0, 217, 255, 0.8);
+  transform: translateY(-2px);
+}
+
+/* Scrollbar for modal */
+.features-modal-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.features-modal-content::-webkit-scrollbar-track {
+  background: rgba(0, 217, 255, 0.1);
+  border-radius: 10px;
+}
+
+.features-modal-content::-webkit-scrollbar-thumb {
+  background: var(--accent-cyan);
+  border-radius: 10px;
+}
+
+.features-modal-content::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-teal);
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+  .project-actions {
+    flex-wrap: wrap;
+  }
+
+  .view-features-btn,
+  .project-link {
+    flex: 1;
+    justify-content: center;
+  }
+}
